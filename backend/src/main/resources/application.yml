@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: "K1J3YkNqQ2dERmQ4TnFYU1FqM0hGZ0tDczdJbVY4RGp0UXZsT1pXcW9yTQ=="
+    ttl-seconds: 7200
+
+spring:
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
